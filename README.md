@@ -12,7 +12,14 @@ PSP 환경에서 한국어가 정상적으로 표시되도록 언어 데이터�
 
 ## 📸 Screenshots
 
-실제 PSP 실행 화면을 추후 추가할 예정입니다.
+### Main Menu
+![Helltaker PSP Korean Main Menu](menu.png)
+
+### Gameplay
+![Helltaker PSP Korean Gameplay](gameplay.png)
+
+### Dialogue
+![Helltaker PSP Korean Dialogue](dialogue.png)
 
 ## 📦 Installation
 
