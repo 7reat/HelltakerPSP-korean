@@ -21,9 +21,9 @@ PSP 환경에서 한국어가 정상적으로 표시되도록 언어 데이터�
 ### Dialogue
 ![Helltaker PSP Korean Dialogue](dialogue.png)
 
-## 📦 Installation
+## 📥 Download
 
-현재 배포 준비 중입니다.
+한국어 패치 배포 준비 중입니다.
 
 ## 🙏 Credits
 
@@ -32,7 +32,22 @@ PSP 환경에서 한국어가 정상적으로 표시되도록 언어 데이터�
 - PSP Port: [SurelyNotVain / Taliayaya](https://github.com/surelynotvain/helltaker-psp)
 - PSP Korean Patch & Hangul Rendering: This project
 
-## ⚠️ Disclaimer
+
+## 🖥️ Compatibility
+
+| Platform | Test Result |
+|---|---|
+| PPSSPP (Windows) | Working |
+| PSP 3000 / ARK 6.61 | Working |
+
+## 📝 Version History
+
+### v1.0
+- 한국어 언어팩 제작
+- PSP 한글 출력 지원
+- PPSSPP 테스트 완료
+
+- ## ⚠️ Disclaimer
 
 This is an unofficial fan-made project and is not affiliated with the original game creator or PSP port developers.
 
