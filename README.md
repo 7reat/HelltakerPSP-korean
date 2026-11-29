@@ -1,1 +1,34 @@
-# Helltaker-korean
+# 🎮 Helltaker PSP Korean Patch 🇰🇷
+
+**PSP용 헬테이커 비공식 한국어 패치 프로젝트입니다.**
+
+PSP 환경에서 한국어가 정상적으로 표시되도록 언어 데이터를 변환하고 한글 출력 작업을 진행했습니다.
+
+## ✨ Features
+
+- 한국어 메뉴 및 텍스트
+- PSP용 한글 이미지 렌더링
+- PSP 3000 / ARK 6.61 실기기 테스트
+
+## 📸 Screenshots
+
+실제 PSP 실행 화면을 추후 추가할 예정입니다.
+
+## 📦 Installation
+
+현재 배포 준비 중입니다.
+
+## 🙏 Credits
+
+- Original Game: [vanripper](https://vanripper.itch.io/helltaker)
+- Existing Korean Translation: [VN Revival](https://vnrevival.fun/ko/games/helltaker)
+- PSP Port: [SurelyNotVain / Taliayaya](https://github.com/surelynotvain/helltaker-psp)
+- PSP Korean Patch & Hangul Rendering: This project
+
+## ⚠️ Disclaimer
+
+This is an unofficial fan-made project and is not affiliated with the original game creator or PSP port developers.
+
+Original game files are not included.
+
+Please respect the rights and distribution terms of the original game and translation.
