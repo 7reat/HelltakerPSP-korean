@@ -63,10 +63,35 @@ The Korean patch v1.0 is now available!
 - PSP 한글 출력 지원
 - PPSSPP 테스트 완료
 
-- ## ⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 This is an unofficial fan-made project and is not affiliated with the original game creator or PSP port developers.
 
+**This project only provides a Korean `LANG.PAK` file. It does not include or distribute the full Helltaker PSP game.**
+
+To use this patch, you must already have the Helltaker PSP port installed. The downloaded Korean `LANG.PAK` must replace the original `LANG.PAK` in the game's folder.
+
+Please back up your original `LANG.PAK` before installing the patch.
+
 Original game files are not included.
 
+The Korean translation is based on VN Revival's existing Korean translation, with permission from its creator, Anton (Master1C8).
+
 Please respect the rights and distribution terms of the original game and translation.
+
+---
+
+
+이 프로젝트는 비공식 팬메이드 프로젝트이며, 원작 게임 제작자 및 PSP 포팅 개발자와 어떠한 공식적인 제휴 관계도 없습니다.
+
+**이 프로젝트는 한국어 언어 파일인 `LANG.PAK`만 제공합니다. 헬테이커 PSP 게임 전체를 포함하거나 배포하지 않습니다.**
+
+이 패치를 사용하려면 헬테이커 PSP 포팅 버전이 별도로 설치되어 있어야 합니다. 다운로드한 한국어 `LANG.PAK` 파일을 게임 폴더에 있는 기존 `LANG.PAK` 파일과 교체해야 합니다.
+
+패치를 설치하기 전에 기존 `LANG.PAK` 파일을 백업해 주세요.
+
+원본 게임 파일은 배포에 포함되어 있지 않습니다.
+
+한국어 번역은 VN Revival의 기존 한국어 번역을 바탕으로 제작되었으며, 번역 제작자인 Anton (Master1C8)에게 사용 및 재배포 허락을 받았습니다.
+
+원작 게임과 번역 자료의 저작권 및 배포 조건을 존중해 주세요.
