@@ -23,7 +23,23 @@ PSP 환경에서 한국어가 정상적으로 표시되도록 언어 데이터�
 
 ## 📥 Download
 
-한국어 패치 배포 준비 중입니다.
+<badge>v1.0</badge>
+
+한국어 패치 v1.0을 공개했습니다!
+
+**[⬇️ Helltaker PSP Korean Patch v1.0 다운로드](https://github.com/7reat/HelltakerPSP-korean/releases/tag/v1.0)**
+
+- 배포 파일: `LANG.PAK`
+- 버전: v1.0
+- 설치 방법은 아래 Installation 항목을 참고해 주세요.
+
+The Korean patch v1.0 is now available!
+
+**[⬇️ Download Helltaker PSP Korean Patch v1.0](https://github.com/7reat/HelltakerPSP-korean/releases/tag/v1.0)**
+
+- File: `LANG.PAK`
+- Version: v1.0
+- See the Installation section for instructions.
 
 ## 🙏 Credits
 
