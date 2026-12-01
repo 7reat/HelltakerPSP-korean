@@ -41,6 +41,96 @@ The Korean patch v1.0 is now available!
 - Version: v1.0
 - See the Installation section for instructions.
 
+  ## 📦 Installation
+
+### Requirements
+- A legally obtained copy of the Helltaker PSP port
+- A PSP console or PPSSPP emulator
+- The Korean `LANG.PAK` file from this release
+
+### Step 1. Download the Korean Patch
+
+1. Visit the [Releases page](https://github.com/7reat/HelltakerPSP-korean/releases).
+2. Open the latest release.
+3. Download the Korean `LANG.PAK` file.
+
+### Step 2. Locate Your Game Folder
+
+Find the folder where your Helltaker PSP game is installed.
+
+The folder should contain files such as:
+- `EBOOT.PBP`
+- `HT.PAK`
+- `MUSIC.PAK`
+- `LANG.PAK`
+
+### Step 3. Back Up the Original File
+
+Before installing the patch, make a backup of your original `LANG.PAK` file.
+
+For example, rename it to:
+
+`LANG_original.PAK`
+
+### Step 4. Install the Korean Patch
+
+1. Copy the downloaded Korean `LANG.PAK` file.
+2. Paste it into your Helltaker PSP game folder.
+3. Replace the existing `LANG.PAK` file when prompted.
+
+### Step 5. Launch the Game
+
+Start Helltaker PSP on your PSP console or PPSSPP emulator.
+
+The game should now display Korean text!
+
+---
+
+
+### 준비물
+- 정식으로 확보한 헬테이커 PSP 포팅 게임 파일
+- PSP 본체 또는 PPSSPP 에뮬레이터
+- 이 릴리스에서 다운로드한 한국어 `LANG.PAK` 파일
+
+### 1단계. 한국어 패치 다운로드
+
+1. [GitHub Releases 페이지](https://github.com/7reat/HelltakerPSP-korean/releases)에 접속합니다.
+2. 최신 릴리스를 선택합니다.
+3. 한국어 `LANG.PAK` 파일을 다운로드합니다.
+
+### 2단계. 게임 폴더 찾기
+
+헬테이커 PSP 게임이 설치된 폴더를 찾습니다.
+
+일반적으로 다음 파일들이 들어 있습니다.
+- `EBOOT.PBP`
+- `HT.PAK`
+- `MUSIC.PAK`
+- `LANG.PAK`
+
+### 3단계. 기존 파일 백업하기
+
+패치를 설치하기 전에 기존 `LANG.PAK` 파일을 백업합니다.
+
+예를 들어 다음과 같이 이름을 변경할 수 있습니다.
+
+`LANG_original.PAK`
+
+### 4단계. 한국어 패치 설치하기
+
+1. 다운로드한 한국어 `LANG.PAK` 파일을 복사합니다.
+2. 헬테이커 PSP 게임 폴더에 붙여넣습니다.
+3. 파일 교체 여부를 묻는 창이 나타나면 기존 `LANG.PAK` 파일을 교체합니다.
+
+### 5단계. 게임 실행하기
+
+PSP 본체 또는 PPSSPP 에뮬레이터에서 헬테이커 PSP를 실행합니다.
+
+이제 게임의 텍스트가 한국어로 표시됩니다!
+
+### 문제 발생 시
+게임이 정상적으로 실행되지 않거나 한국어가 표시되지 않는다면 기존 `LANG.PAK` 백업 파일을 복원해 주세요.
+
 ## 🙏 Credits
 
 - Original Game: [vanripper](https://vanripper.itch.io/helltaker)
