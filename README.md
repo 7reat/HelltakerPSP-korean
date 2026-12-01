@@ -1,4 +1,4 @@
-# 🎮 Helltaker PSP Korean Patch 🇰🇷
+# Helltaker PSP Korean Patch 🇰🇷
 
 **PSP용 헬테이커 비공식 한국어 패치 프로젝트입니다.**
 
